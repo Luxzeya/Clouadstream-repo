@@ -42,3 +42,6 @@ cloudstream {
     tvTypes = listOf("Anime")
     iconUrl = "https://www.google.com/s2/favicons?domain=kuramanime.ing&sz=%size%"
 }
+
+// Workflow expects output under kuramanime/build (lowercase)
+layout.buildDirectory.set(file("../kuramanime/build"))
