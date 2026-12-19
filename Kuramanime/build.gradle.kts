@@ -34,3 +34,11 @@ dependencies {
     implementation("com.github.Blatzar:NiceHttp:0.4.11")
     implementation("org.jsoup:jsoup:1.18.3")
 }
+
+cloudstream {
+    language = "id"
+    authors = listOf("Luxzeya")
+    status = 1
+    tvTypes = listOf("Anime")
+    iconUrl = "https://www.google.com/s2/favicons?domain=kuramanime.ing&sz=%size%"
+}
