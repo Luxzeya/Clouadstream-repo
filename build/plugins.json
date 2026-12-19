@@ -1,0 +1,20 @@
+[
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=kuramanime.ing&sz=%size%",
+        "fileHash": "sha256-563b93ca5650cce2ad52fd80d1c5292fc4a735869062504ca3a8e5195de634cd",
+        "apiVersion": 1,
+        "fileSize": 29961,
+        "status": 1,
+        "language": "id",
+        "authors": [
+            "Luxzeya"
+        ],
+        "tvTypes": [
+            "Anime"
+        ],
+        "version": 1,
+        "internalName": "kuramanime",
+        "url": "",
+        "name": "kuramanime"
+    }
+]

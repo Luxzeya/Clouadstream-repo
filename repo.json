@@ -1,0 +1,8 @@
+{
+  "name": "luxzeya CloudStream",
+  "description": "My CloudStream extensions",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/Luxzeya/Clouadstream-repo/builds/plugins.json"
+  ]
+}
