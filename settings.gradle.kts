@@ -17,4 +17,4 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "MyCloudStreamRepo"
-include(":kuramanime")
+include(":Kuramanime")
