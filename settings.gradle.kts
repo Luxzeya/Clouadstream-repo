@@ -17,4 +17,5 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "MyCloudStreamRepo"
-include(":Kuramanime")
+include(":kuramanime")
+project(":kuramanime").projectDir = file("Kuramanime")
